@@ -1,20 +1,5 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>Аналитика</title>
-<style>
-body{background:lavender;font-family:Arial;margin:15px}
-.row{display:flex;gap:15px;margin-bottom:15px}
-.block{background:white;border-radius:12px;padding:12px;box-shadow:0 2px 6px rgba(0,0,0,.12)}
-table{width:100%;border-collapse:collapse}
-th{background:#2e3d4f;color:white;padding:6px;font-size:13px;text-align:left}
-td{padding:5px 6px;border-bottom:1px solid #eee;font-size:13px}
-.sum{color:#800020;font-weight:bold;text-align:right}
-.income{color:#0A5C26;font-weight:bold;text-align:right}
-.cash{color:#B86E00;font-weight:bold;text-align:right}
-.hidden{display:none}.small{font-size:11px}
-.btn-hide{background:#3a4a5e;color:white;border:0;font-size:11px;padding:4px 8px;border-radius:5px;float:right;cursor:pointer}
-.btn{background:#2e3d4f;color:white;border:0;padding:5px 10px;border-radius:5px;cursor:pointer}
-.search-output{font-size:0.9em}
-.summary{display:flex;justify-content:space-between;font-weight:bold;margin:12px 0;padding:8px 0;border-top:1px dashed #ccc;border-bottom:1px dashed #ccc}
-</style>
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>АРИФМОС · АНАЛИТИК</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 <script>
 function clearBlock(id){document.getElementById(id).style.display='none'}
 function toggle(w,wo,st,btn,key){const W=document.getElementById(w),WO=document.getElementById(wo);const hide=!W.classList.contains('hidden');W.classList.toggle('hidden',hide);WO.classList.toggle('hidden',!hide);document.getElementById(st).textContent=hide?'Переводы скрыты':'';document.getElementById(btn).textContent=hide?'Показать переводы':'Скрыть переводы';localStorage.setItem(key,hide?'1':'0')}
@@ -25,14 +10,14 @@ window.onload=()=>{[['top7-w','top7-wo','top7-st','top7-btn','h7'],['top5-w','to
 
 <!-- Ряд 1: Валюты 1/4 | Карты 2/4 | Акции 1/4 -->
 <div class="row">
-  <div class="block" style="flex:1;min-width:0;">{% include 'blocks/currency.html' %}</div>
-  <div class="block" style="flex:2;min-width:0;">{% include 'blocks/cards.html' %}</div>
-  <div class="block" style="flex:1;min-width:0;">{% include 'blocks/stocks.html' %}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/currency.html' %}</div>
+  <div style="flex:2;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/cards.html' %}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/stocks.html' %}</div>
 </div>
 
 <!-- Ряд 2: Поиск по файлу | Телефон + ФЛ -->
 <div class="row">
-  <div class="block" style="flex:1;min-width:0;">{% include 'blocks/search_file.html' %}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/search_file.html' %}</div>
   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:15px;">
     {% include 'blocks/search_phone.html' %}
     {% include 'blocks/search_transfers.html' %}
@@ -43,9 +28,9 @@ window.onload=()=>{[['top7-w','top7-wo','top7-st','top7-btn','h7'],['top5-w','to
 
 <!-- Ряд 3: Топы -->
 <div class="row">
-  <div class="block" style="flex:1;min-width:0;">{% include 'blocks/top3.html' %}</div>
-  <div class="block" style="flex:1;min-width:0;">{% include 'blocks/top5.html' %}</div>
-  <div class="block" style="flex:1;min-width:0;">{% include 'blocks/top7.html' %}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/top3.html' %}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/top5.html' %}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">{% include 'blocks/top7.html' %}</div>
 </div>
 
 <!-- Ряд 4: Отчёты -->
