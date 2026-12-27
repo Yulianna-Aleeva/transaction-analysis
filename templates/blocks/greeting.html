@@ -1,10 +1,10 @@
-
-  <h2 style="text-align:center;margin-bottom:2px;">
-    <a href="/" onclick="localStorage.clear()" style="text-decoration:none;color:inherit;">
-      {{ greeting }}! Вас приветствует аналитик транзакций
+<header class="hero-header">
+    <img src="{{ url_for('static', filename='logo.png') }}" alt="Арифмос · Аналитик" class="hero-logo">
+    <div class="hero-center">
+        <h2>{{ greeting }}! Вас приветствует аналитик транзакций</h2>
+        <p>АРИФМОС · АНАЛИТИК — сводка по картам, курсам валют и расходам</p>
+    </div>
+    <a href="/" class="refresh-btn-link" title="Обновить">
+        <img src="{{ url_for('static', filename='refresh.png') }}" alt="Обновить" class="refresh-btn-img">
     </a>
-  </h2>
-  <div style="text-align:center;font-size:32px;margin:4px 0;">
-    <a href="/" onclick="localStorage.clear()" style="text-decoration:none;">😊</a>
-  </div>
-  <p style="text-align:center;font-size:11px;margin-top:2px;">Чтобы вернуться на главную, нажмите на смайлик.</p>
+</header>
