@@ -71,6 +71,7 @@ body {
 .block h3, .block h4 {
     color: var(--emerald-dark);
     font-size: 16px;
+    line-height: 22px;
     margin: 0 0 10px;
 }
 
@@ -85,7 +86,7 @@ th {
     text-align: left;
 }
 
-th:not(:first-child), .sum, .income, .cash { text-align: right; }
+th:not(:first-child) { text-align: right; }
 
 td {
     padding: 5px 6px;
@@ -96,9 +97,10 @@ td {
 tr:hover td { background: var(--emerald-light); }
 
 /* === ЦВЕТА СУММ === */
-.sum { color: #800020; font-weight: bold; }
-.income { color: #0A5C26; font-weight: bold; }
-.cash { color: #B86E00; font-weight: bold; }
+.sum, .income, .cash { font-weight: bold; text-align: right; }
+.sum { color: #800020; }
+.income { color: #0A5C26; }
+.cash { color: #B86E00; }
 
 /* === КНОПКИ И ПОЛЯ === */
 .btn, .btn-hide { color: #ffffff; border: 0; border-radius: 5px; cursor: pointer; }
@@ -106,7 +108,7 @@ tr:hover td { background: var(--emerald-light); }
 .btn-hide { background: var(--emerald-muted); font-size: 11px; padding: 4px 8px; float: right; }
 .btn:hover, .btn-hide:hover { background: var(--emerald-dark); }
 
-input[type="text"], input[type="date"], select {
+input, select {
     border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 4px 8px;
@@ -127,11 +129,3 @@ input[type="text"], input[type="date"], select {
     border-top: 1px dashed var(--border-color);
     border-bottom: 1px dashed var(--border-color);
 }
-
-.block h3, .block h4 {
-    color: var(--emerald-dark);
-    font-size: 16px;
-    line-height: 22px;
-    margin: 0 0 10px;
-}
-
