@@ -1,0 +1,131 @@
+/* === ПАЛИТРА ЦВЕТОВ === */
+:root {
+    --bg-beige: #f5f0e6;        /* Светло-бежевый фон */
+    --card-bg: #ffffff;         /* Белый фон плиток */
+    --emerald-dark: #0f3d36;    /* Тёмно-изумрудный (шапка, таблицы) */
+    --emerald-main: #1b5e54;    /* Изумрудный (кнопки, рамка сверху) */
+    --emerald-muted: #2d6a60;   /* Приглушённый изумрудный (кнопка скрытия) */
+    --emerald-light: #e6f0ed;   /* Светло-мятный (подсветка строк) */
+    --gold-accent: #b89656;     /* Золотой акцент */
+    --text-main: #1e2d2b;       /* Тёмно-графитовый текст */
+    --border-color: #dcd3c2;    /* Песочно-бежевые рамки */
+}
+
+/* === ОСНОВА СТРАНИЦЫ === */
+body {
+    background: var(--bg-beige);
+    color: var(--text-main);
+    font-family: Arial, sans-serif;
+    margin: 15px;
+}
+
+/* === ШАПКА САЙТА === */
+.hero-header {
+    background: var(--emerald-dark);
+    color: var(--bg-beige);
+    border: 1px solid var(--gold-accent);
+    border-radius: 12px;
+    padding: 14px 22px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: 0 3px 10px rgba(15, 61, 54, 0.12);
+}
+
+.hero-logo {
+    height: 86px;
+    border-radius: 10px;
+    border: 1px solid rgba(184, 150, 86, 0.6);
+}
+
+.hero-center { text-align: center; }
+.hero-center h2 { margin: 0 0 6px; font-size: 21px; color: #A8D8CE; }
+.hero-center p { margin: 0; font-size: 13px; color: #cfe0dc; }
+
+.refresh-btn-link { display: inline-flex; transition: transform 0.2s ease; }
+.refresh-btn-link:hover { transform: scale(1.07); }
+
+.refresh-btn-img {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    border: 2px solid var(--gold-accent);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* === СЕТКА И ПЛИТКИ === */
+.row { display: flex; gap: 15px; margin-bottom: 15px; }
+
+.block {
+    flex: 1;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--emerald-main);
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(15, 61, 54, 0.08);
+}
+
+.block h3, .block h4 {
+    color: var(--emerald-dark);
+    font-size: 16px;
+    line-height: 22px;
+    margin: 0 0 10px;
+}
+
+/* === ТАБЛИЦЫ === */
+table { width: 100%; border-collapse: collapse; }
+
+th {
+    background: var(--emerald-dark);
+    color: #f4e7c8;
+    padding: 6px;
+    font-size: 13px;
+    text-align: left;
+}
+
+th:not(:first-child) { text-align: right; }
+
+td {
+    padding: 5px 6px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 13px;
+}
+
+tr:hover td { background: var(--emerald-light); }
+
+/* === ЦВЕТА СУММ === */
+.sum, .income, .cash { font-weight: bold; text-align: right; }
+.sum { color: #800020; }
+.income { color: #0A5C26; }
+.cash { color: #B86E00; }
+
+/* === КНОПКИ И ПОЛЯ === */
+.btn, .btn-hide { color: #ffffff; border: 0; border-radius: 5px; cursor: pointer; }
+.btn { background: var(--emerald-main); padding: 5px 10px; }
+.btn-hide { background: var(--emerald-muted); font-size: 11px; padding: 4px 8px; float: right; }
+.btn:hover, .btn-hide:hover { background: var(--emerald-dark); }
+
+input, select {
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 4px 8px;
+    background: #fcfaf6;
+}
+
+/* === СЛУЖЕБНЫЕ КЛАССЫ === */
+.hidden { display: none; }
+.small { font-size: 11px; color: transparent; user-select: none; }
+.search-output { font-size: 0.9em; }
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 12px 0;
+    padding: 8px 0;
+    border-top: 1px dashed var(--border-color);
+    border-bottom: 1px dashed var(--border-color);
+}
