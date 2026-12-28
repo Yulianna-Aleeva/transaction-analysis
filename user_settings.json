@@ -1,6 +1,12 @@
 {
-  "currency_url": "https://www.cbr-xml-daily.ru/daily_json.js",
+  "_comment_user": "=== ПОЛЬЗОВАТЕЛЬСКИЕ НАСТРОЙКИ (можно редактировать) ===",
+
   "user_currencies": ["CNY", "USD", "EUR"],
-  "trading_url": "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities.json",
-  "user_stocks": ["AAPL", "AMZN", "GOOGL", "MSFT", "TSLA"]
+
+  "user_stocks": ["AAPL", "AMZN", "GOOGL", "MSFT", "TSLA"],
+
+
+  "_comment_api": "=== СИСТЕМНЫЕ АДРЕСА API ===",
+  "currency_url": "https://www.cbr-xml-daily.ru/daily_json.js",
+  "trading_url": "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities.json"
 }

@@ -129,3 +129,15 @@ input, select {
     border-top: 1px dashed var(--border-color);
     border-bottom: 1px dashed var(--border-color);
 }
+
+.block form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.block form input[type="text"] {
+    flex: 1;
+    min-width: 110px;
+}
